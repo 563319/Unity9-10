@@ -18,14 +18,48 @@ public class DuckSpawnerScript : MonoBehaviour
     public bool duckAllowedToSpawn = false;
     public int ducksSpawnedSinceRoundStart = 0;
     public PlayerScript plr;
+    int duckQuota;
+    public LoseScript loseScript;
+    bool paused = false; //lose screen related
     //10 ducks per round 
     void Start()
     {
         gameData.round = 1;
     }
-
+    /*
+    duck quota
+    round min
+    1-10     6/10
+    11-12    7/10
+    13-14    8/10
+    15-19    9/10
+    20+      10/10
+    */
     void Update()
     {
+        
+        if (gameData.round >= 1 && gameData.round <= 10)
+        {
+            duckQuota = 6;
+        }
+        if (gameData.round >= 11 && gameData.round <= 12)
+        {
+            duckQuota = 7;
+        }
+        if (gameData.round >= 13 && gameData.round <= 14)
+        {
+            duckQuota = 8;
+        }
+        if (gameData.round >= 15 && gameData.round <= 19)
+        {
+            duckQuota = 9;
+        }
+        if (gameData.round > 20)
+        {
+            duckQuota = 9;
+        }
+
+
         if (duckAllowedToSpawn == true && ducksSpawnedSinceRoundStart < 10)
         {
             //StartCoroutine(SpawnDuck(1));
@@ -34,20 +68,25 @@ public class DuckSpawnerScript : MonoBehaviour
         }
         if (ducksSpawnedSinceRoundStart == 10 && duckAllowedToSpawn)/// START NEXT ROUND
         {
-            ducksSpawnedSinceRoundStart = 0;
-            //reset everything
-            //next round
-            duckAllowedToSpawn = false;
-            plr.bullets = 3;
-            duckUI.ResetDuckUI();
-            gameData.round+=1;
-            plr.allowedToShoot = false;
-            dogIntroScript.AnimON();
-            //play dog anim(that isnt made yet) again 
-            // which sets duck allowed to spawn to tue and set can shoot true like below
-            //duckAllowedToSpawn = true;
-            //plr.allowedToShoot = true;
+            if (plr.ducksShot >= duckQuota )
+            {
+                //next round reset
+                ducksSpawnedSinceRoundStart = 0;
+                plr.ducksShot = 0;
+
+                duckAllowedToSpawn = false;
+                plr.bullets = 3;
+                duckUI.ResetDuckUI();
+                gameData.round+=1;
+                plr.allowedToShoot = false;
+                dogIntroScript.AnimON();
+            }
+            else   //player has lost
+            {
+                loseScript.LoseScreen();
+            }
         }
+        
     }
 
     //

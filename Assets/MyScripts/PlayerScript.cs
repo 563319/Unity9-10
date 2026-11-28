@@ -69,6 +69,7 @@ public class PlayerScript : MonoBehaviour
             {
                 duck.isDead = true;
                 score += duck.scoreValue;
+                ducksShot+=1;
             }
             hitCopy = hit;
             
