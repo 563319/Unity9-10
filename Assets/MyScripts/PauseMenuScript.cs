@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 public class PauseMenuScript : MonoBehaviour
 {
     public GameObject PauseMenu;
-
+    public GameSO gameData;
     // Update is called once per frame
     void Update()
     {
@@ -13,6 +13,9 @@ public class PauseMenuScript : MonoBehaviour
     }
     public void GoToMenu()
     {
+        print("high score: " + gameData.highScore);
+        PlayerPrefs.SetInt("highScore", gameData.highScore);
+        PlayerPrefs.Save();
         Time.timeScale = 1;
         SceneManager.LoadScene("FrontEnd");
     }

@@ -15,8 +15,8 @@ public class MenuScoreScript : MonoBehaviour
         }
         else
         {
-            print("setting highscore pref");
-            PlayerPrefs.SetFloat("highScore", 0);//defualt value - 0 if null
+            
+            PlayerPrefs.SetInt("highScore", 0);//defualt value - 0 if null
             PlayerPrefs.Save();
         }
     }
