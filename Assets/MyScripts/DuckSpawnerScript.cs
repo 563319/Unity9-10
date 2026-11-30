@@ -20,7 +20,7 @@ public class DuckSpawnerScript : MonoBehaviour
     public PlayerScript plr;
     int duckQuota;
     public LoseScript loseScript;
-    bool paused = false; //lose screen related
+    
     //10 ducks per round 
     void Start()
     {
@@ -62,7 +62,6 @@ public class DuckSpawnerScript : MonoBehaviour
 
         if (duckAllowedToSpawn == true && ducksSpawnedSinceRoundStart < 10)
         {
-            //StartCoroutine(SpawnDuck(1));
             SpawnDuck();
             
         }
@@ -92,28 +91,12 @@ public class DuckSpawnerScript : MonoBehaviour
     //
     /*
 
-    what i need to do:
-
-    make a bool "duckAllowedToSpawn" set it false after spawning a duck
-
-    when a duck escape anim (   bird escapes - change sky color and make duck leave screen by anim -> )or dog showing the duck caught anim ends it 
-    triggers a func that sets duckAllowedToSpawn to true
-
-    round system will work in a similar way
-    add duck escape anim
-
-   stop the player being able to shoot inbetween duck spawns
-
     mabye make sprites for dog holding other color of duck
-
-    ***got to do bullet ui aswell, just disable/enable a object based on bullets fired
     */
     //
 
     void SpawnDuck()
-    {
-
-        //yield return new WaitForSeconds(secs);
+    {    
         duckAllowedToSpawn = false;
         ducksSpawnedSinceRoundStart += 1;
         int randNum = Random.Range(1,11);

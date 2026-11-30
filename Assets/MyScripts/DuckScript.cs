@@ -171,18 +171,11 @@ public class DuckScript : MonoBehaviour
                     print("should cleanup");
                     StartCoroutine(DuckEscapeCleanUp(2));
                 }
-                
-                //instantiate ui escape anim - trigger duckAllowedToSpawn to true
-                // move duck of screen then destroy 
-                //disable tint;
             }
         }
         else //  IS DEAD  //
         {
             plr.allowedToShoot = false;
-            //duck has died so play death animation stuff
-            //show shot anim wait then go down and play dead anim
-
             if (canCallShot == true)
             {
                Shot();
