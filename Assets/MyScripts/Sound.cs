@@ -11,6 +11,8 @@ public class Sound
 
     [Range(0f, 3f)]
     public float pitch;
+    [Range(0f,1f)]
+    public float spatialBlend;
     public bool loop;
     public bool playOnAwake;
     [HideInInspector]

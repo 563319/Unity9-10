@@ -122,6 +122,7 @@ public class DuckScript : MonoBehaviour
                 scoreValue += 3000;
             }
         }
+        
         AudioManager.instance.PlaySound("WingsFlap");
     }
 

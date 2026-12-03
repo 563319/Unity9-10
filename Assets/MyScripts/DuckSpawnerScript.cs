@@ -96,7 +96,8 @@ public class DuckSpawnerScript : MonoBehaviour
     //
 
     void SpawnDuck()
-    {    
+    {
+        
         duckAllowedToSpawn = false;
         ducksSpawnedSinceRoundStart += 1;
         int randNum = Random.Range(1,11);
