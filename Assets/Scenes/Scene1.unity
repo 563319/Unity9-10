@@ -17534,6 +17534,107 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2001383345}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &2001974177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2001974179}
+  - component: {fileID: 2001974178}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2001974178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2001974177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c95d0f43851829549992769686369ba6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  sounds:
+  - name: GunShot
+    clip: {fileID: 8300000, guid: 5c62c7c2f58173440a9cc125c90d5cff, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: DogBark
+    clip: {fileID: 8300000, guid: 36e4ae6a0f3f9804995d0a15e231816e, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: WingsFlap
+    clip: {fileID: 8300000, guid: 0e94d80e2a05ac0439123d7cf5130222, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 1
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: DeadDuckLanding
+    clip: {fileID: 8300000, guid: d8da9b949cd4ae745875078d17a85732, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: ScoreTick
+    clip: {fileID: 8300000, guid: 038c327952d7aa74db4d0b74f566255b, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: UIClick
+    clip: {fileID: 8300000, guid: b52f2199c07283045ad691116ea15857, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: Quack
+    clip: {fileID: 8300000, guid: c30642908b4ccd84586a956a0fe9627e, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+  - name: PauseBeep
+    clip: {fileID: 8300000, guid: bcde7eec12779474a8c7164c8f1a7665, type: 3}
+    volume: 0.54
+    pitch: 1
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
+--- !u!4 &2001974179
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2001974177}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.5, y: 6.3992, z: 12.12185}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2007128679
 GameObject:
   m_ObjectHideFlags: 0
@@ -18967,3 +19068,4 @@ SceneRoots:
   - {fileID: 2106602747}
   - {fileID: 4480086818790619045}
   - {fileID: 1336158641}
+  - {fileID: 2001974179}

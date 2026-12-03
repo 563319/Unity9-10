@@ -20,4 +20,8 @@ public class DogIntroScript : MonoBehaviour
         plr.allowedToShoot = true;
         AnimOFF();
     }
+    public void PlayBarkSFX()
+    {
+        AudioManager.instance.PlaySound("DogBark");
+    }
 }

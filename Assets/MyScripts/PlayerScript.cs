@@ -55,6 +55,7 @@ public class PlayerScript : MonoBehaviour
         }  
         */
         //sphere cast
+        AudioManager.instance.PlaySound("GunShot");
         bullets -= 1;
         float thickness = 0.1f; //<-- Desired thickness here. //also radius
         float maxDist = 300;
@@ -70,6 +71,7 @@ public class PlayerScript : MonoBehaviour
                 duck.isDead = true;
                 score += duck.scoreValue;
                 ducksShot+=1;
+                
             }
             hitCopy = hit;
             

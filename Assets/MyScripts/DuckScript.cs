@@ -23,6 +23,7 @@ public class DuckScript : MonoBehaviour
     float escapeTimer = 0;
     float escapeTimeMax = 11;
     bool isEscaping = false;
+    bool playedLandSFX = false;
     Animator UIanim;
 
     Animator UITintAnim;
@@ -121,7 +122,7 @@ public class DuckScript : MonoBehaviour
                 scoreValue += 3000;
             }
         }
-        
+        AudioManager.instance.PlaySound("WingsFlap");
     }
 
     
@@ -130,6 +131,7 @@ public class DuckScript : MonoBehaviour
        
         if (isDead == false)
         {
+            
             escapeTimer += Time.deltaTime;
             if (escapeTimer >= escapeTimeMax || plr.bullets <= 0)
             {
@@ -142,25 +144,30 @@ public class DuckScript : MonoBehaviour
                 //flip sprs
                 if (rb.linearVelocity.x > 0)
                 {
+                    AudioManager.instance.PlaySound("Quack");
                     spr.flipX = false;
                 }
                 if (rb.linearVelocity.x < 0)
                 {
+                    AudioManager.instance.PlaySound("Quack");
                     spr.flipX = true;
                 }
                 //stops angles taht are too straight looking
                 if (Mathf.Abs(rb.linearVelocity.x) < 0.5f * speed)
                 {
+                    AudioManager.instance.PlaySound("Quack");
                     rb.linearVelocity = GetRandomDirection() * speed;
                 }
                 if (Mathf.Abs(rb.linearVelocity.y) < 0.5f * speed)
                 {
+                    AudioManager.instance.PlaySound("Quack");
                     rb.linearVelocity = GetRandomDirection() * speed;
                 }
                 RandDirectionChange();
             }
             else  // IS ESCAPING //
             {
+                AudioManager.instance.PlaySound("Quack");
                 plr.allowedToShoot = false;
                 UIanim.SetBool("active", true);
                 UITintAnim.SetBool("active", true);
@@ -175,6 +182,7 @@ public class DuckScript : MonoBehaviour
         }
         else //  IS DEAD  //
         {
+            AudioManager.instance.StopSound("WingsFlap");
             plr.allowedToShoot = false;
             if (canCallShot == true)
             {
@@ -185,7 +193,12 @@ public class DuckScript : MonoBehaviour
             sphereCol.enabled = false;
             if (transform.position.y <= 4.5)
             {
-                rb.linearVelocity = new Vector3(0, 0, 0);
+                if (playedLandSFX == false)
+                {
+                    AudioManager.instance.PlaySound("DeadDuckLanding");
+                    playedLandSFX = true;
+                }
+                    rb.linearVelocity = new Vector3(0, 0, 0);
                 gameObject.GetComponent<SpriteRenderer>().enabled = false;
                 StartCoroutine(SpawnDogPopUp(1, gameObject));
                 //Destroy(gameObject); in above coroutine
@@ -217,7 +230,7 @@ public class DuckScript : MonoBehaviour
         rb.linearVelocity = Vector3.zero;
         anim.SetBool("isShot", true);
         //wait a second then call fall
-
+        
         StartCoroutine(Fall(1));
     }
     IEnumerator Fall(int secs)
@@ -231,6 +244,7 @@ public class DuckScript : MonoBehaviour
    IEnumerator spawnScoreIndicator(float secs)
    {
         yield return new WaitForSeconds(secs);
+        AudioManager.instance.PlaySound("ScoreTick");
         Vector3 spawnPos = new Vector3(transform.position.x, transform.position.y + 2, transform.position.z);
         GameObject clone;
         clone = Instantiate(scoreText, spawnPos, transform.rotation);

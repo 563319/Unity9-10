@@ -13,6 +13,7 @@ public class PauseMenuScript : MonoBehaviour
     }
     public void GoToMenu()
     {
+        AudioManager.instance.PlaySound("UIClick");
         print("high score: " + gameData.highScore);
         PlayerPrefs.SetInt("highScore", gameData.highScore);
         PlayerPrefs.Save();
@@ -22,11 +23,13 @@ public class PauseMenuScript : MonoBehaviour
 
     public void PauseGame()
     {
+        AudioManager.instance.PlaySound("PauseBeep");
         PauseMenu.SetActive(true);
         Time.timeScale = 0;
     }
     public void ResumeGame()
     {
+        AudioManager.instance.PlaySound("UIClick");
         PauseMenu.SetActive(false);
         Time.timeScale = 1;
     }
