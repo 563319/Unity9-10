@@ -17568,6 +17568,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 5c62c7c2f58173440a9cc125c90d5cff, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17575,6 +17576,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 36e4ae6a0f3f9804995d0a15e231816e, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17582,6 +17584,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 0e94d80e2a05ac0439123d7cf5130222, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 1
     playOnAwake: 0
     source: {fileID: 0}
@@ -17589,6 +17592,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: d8da9b949cd4ae745875078d17a85732, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17596,6 +17600,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 038c327952d7aa74db4d0b74f566255b, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17603,6 +17608,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: b52f2199c07283045ad691116ea15857, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17610,6 +17616,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: c30642908b4ccd84586a956a0fe9627e, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
@@ -17617,6 +17624,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: bcde7eec12779474a8c7164c8f1a7665, type: 3}
     volume: 0.54
     pitch: 1
+    spatialBlend: 0
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
