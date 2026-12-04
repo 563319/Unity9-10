@@ -5,7 +5,10 @@ public class DogIntroScript : MonoBehaviour
     public PlayerScript plr;
     public DuckSpawnerScript dss;
     public Animator anim;
-
+    private void Start()
+    {
+        AudioManager.instance.PlaySound("DogBark");
+    }
     public void AnimOFF()
     {
         anim.SetBool("active", false);

@@ -145,30 +145,30 @@ public class DuckScript : MonoBehaviour
                 //flip sprs
                 if (rb.linearVelocity.x > 0)
                 {
-                    AudioManager.instance.PlaySound("Quack");
+                    
                     spr.flipX = false;
                 }
                 if (rb.linearVelocity.x < 0)
                 {
-                    AudioManager.instance.PlaySound("Quack");
+                    
                     spr.flipX = true;
                 }
                 //stops angles taht are too straight looking
                 if (Mathf.Abs(rb.linearVelocity.x) < 0.5f * speed)
                 {
-                    AudioManager.instance.PlaySound("Quack");
+                    
                     rb.linearVelocity = GetRandomDirection() * speed;
                 }
                 if (Mathf.Abs(rb.linearVelocity.y) < 0.5f * speed)
                 {
-                    AudioManager.instance.PlaySound("Quack");
+                    
                     rb.linearVelocity = GetRandomDirection() * speed;
                 }
                 RandDirectionChange();
             }
             else  // IS ESCAPING //
             {
-                AudioManager.instance.PlaySound("Quack");
+                
                 plr.allowedToShoot = false;
                 UIanim.SetBool("active", true);
                 UITintAnim.SetBool("active", true);
@@ -278,6 +278,7 @@ public class DuckScript : MonoBehaviour
         {
             rb.linearVelocity = GetRandomDirection() * speed;
             dirChangeTimer = Random.Range(2,4);
+            AudioManager.instance.PlaySound("Quack");
         }
     }
     
