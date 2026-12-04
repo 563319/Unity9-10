@@ -259,6 +259,7 @@ public class DuckScript : MonoBehaviour
     IEnumerator SpawnDogPopUp(float secs, GameObject obj)
     {
         yield return new WaitForSeconds(secs);
+        gameData.LastDuckColour = colour;
         print("trying to spawn dog");
         GameObject clone;
         clone = Instantiate(DogWithOneBlackDuck, new Vector3(transform.position.x, transform.position.y-1.2f, transform.position.z), transform.rotation);
