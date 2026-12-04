@@ -17628,6 +17628,14 @@ MonoBehaviour:
     loop: 0
     playOnAwake: 0
     source: {fileID: 0}
+  - name: DuckFall
+    clip: {fileID: 8300000, guid: 43e564405cd120d4ab8b67e143c9dcd4, type: 3}
+    volume: 0.54
+    pitch: 1
+    spatialBlend: 0
+    loop: 0
+    playOnAwake: 0
+    source: {fileID: 0}
 --- !u!4 &2001974179
 Transform:
   m_ObjectHideFlags: 0

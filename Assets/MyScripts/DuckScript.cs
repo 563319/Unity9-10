@@ -176,6 +176,7 @@ public class DuckScript : MonoBehaviour
                 sphereCol.enabled = false;
                 if (transform.position.y >= 10)
                 {
+                    AudioManager.instance.StopSound("WingsFlap");
                     print("should cleanup");
                     StartCoroutine(DuckEscapeCleanUp(2));
                 }
@@ -237,6 +238,7 @@ public class DuckScript : MonoBehaviour
     IEnumerator Fall(int secs)
     {
         yield return new WaitForSeconds(secs);
+        AudioManager.instance.PlaySound("DuckFall");
         StartCoroutine(spawnScoreIndicator(0.2f));
         anim.SetBool("isDead", true);
         rb.linearVelocity = new Vector3(0,-3f,0);
