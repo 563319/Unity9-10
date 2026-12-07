@@ -17597,8 +17597,8 @@ MonoBehaviour:
     playOnAwake: 0
     source: {fileID: 0}
   - name: ScoreTick
-    clip: {fileID: 8300000, guid: 038c327952d7aa74db4d0b74f566255b, type: 3}
-    volume: 0.54
+    clip: {fileID: 8300000, guid: a800f5b8d3fa8304a933700cd354a95e, type: 3}
+    volume: 0.15
     pitch: 1
     spatialBlend: 0
     loop: 0
