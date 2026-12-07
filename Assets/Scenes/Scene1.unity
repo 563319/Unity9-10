@@ -17599,7 +17599,7 @@ MonoBehaviour:
   - name: ScoreTick
     clip: {fileID: 8300000, guid: a800f5b8d3fa8304a933700cd354a95e, type: 3}
     volume: 0.15
-    pitch: 1
+    pitch: 1.98
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
