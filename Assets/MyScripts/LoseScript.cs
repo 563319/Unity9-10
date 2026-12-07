@@ -23,15 +23,17 @@ public class LoseScript : MonoBehaviour
         anim.SetBool("active", true);
         dss.duckAllowedToSpawn = false;
         dss.plr.allowedToShoot = false;
-        
+        AudioManager.instance.StopSound("GameMUSIC");
+        AudioManager.instance.PlaySound("LostJINGLE");
 
         //show text saying u lost and red panel
         //wait a couple seconds and quit to menu
-        StartCoroutine(QuitToMenu(2f));
+        StartCoroutine(QuitToMenu(4f));
     }
     IEnumerator QuitToMenu(float secs)
     {
         yield return new WaitForSecondsRealtime(secs);
+        AudioManager.instance.StopSound("LostJINGLE");
         Time.timeScale = 1;
         SceneManager.LoadScene("FrontEnd");
     }

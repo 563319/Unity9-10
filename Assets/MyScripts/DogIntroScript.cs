@@ -7,6 +7,7 @@ public class DogIntroScript : MonoBehaviour
     public Animator anim;
     private void Start()
     {
+        
         AudioManager.instance.PlaySound("DogBark");
     }
     public void AnimOFF()
@@ -19,6 +20,8 @@ public class DogIntroScript : MonoBehaviour
     }
     public void StartRound()
     {
+        AudioManager.instance.StopSound("WonJINGLE");
+        AudioManager.instance.PlaySound("GameMUSIC");
         dss.duckAllowedToSpawn = true;
         plr.allowedToShoot = true;
         AnimOFF();

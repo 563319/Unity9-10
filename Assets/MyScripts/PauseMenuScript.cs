@@ -1,4 +1,5 @@
 
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -24,12 +25,21 @@ public class PauseMenuScript : MonoBehaviour
     public void PauseGame()
     {
         AudioManager.instance.PlaySound("PauseBeep");
+        //StartCoroutine(PlayPauseMusic(1f));
         PauseMenu.SetActive(true);
         AudioListener.pause = true;
         Time.timeScale = 0;
     }
+    /*
+    IEnumerator PlayPauseMusic(float secs)
+    {
+        yield return new WaitForSeconds(secs);
+        AudioManager.instance.PlaySound("PauseMenuMUSIC");
+    }
+    */
     public void ResumeGame()
     {
+        //AudioManager.instance.StopSound("PauseMenuMUSIC");
         AudioManager.instance.PlaySound("UIClick");
         PauseMenu.SetActive(false);
         AudioListener.pause = false;

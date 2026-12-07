@@ -69,10 +69,11 @@ public class DuckSpawnerScript : MonoBehaviour
         {
             if (plr.ducksShot >= duckQuota )
             {
+                AudioManager.instance.StopSound("GameMUSIC");
                 //next round reset
                 ducksSpawnedSinceRoundStart = 0;
                 plr.ducksShot = 0;
-
+                AudioManager.instance.PlaySound("WonJINGLE");
                 duckAllowedToSpawn = false;
                 plr.bullets = 3;
                 duckUI.ResetDuckUI();
