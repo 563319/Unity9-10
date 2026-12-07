@@ -25,12 +25,14 @@ public class PauseMenuScript : MonoBehaviour
     {
         AudioManager.instance.PlaySound("PauseBeep");
         PauseMenu.SetActive(true);
+        AudioListener.pause = true;
         Time.timeScale = 0;
     }
     public void ResumeGame()
     {
         AudioManager.instance.PlaySound("UIClick");
         PauseMenu.SetActive(false);
+        AudioListener.pause = false;
         Time.timeScale = 1;
     }
 

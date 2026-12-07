@@ -17571,6 +17571,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: DogBark
     clip: {fileID: 8300000, guid: 36e4ae6a0f3f9804995d0a15e231816e, type: 3}
@@ -17579,6 +17580,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: WingsFlap
     clip: {fileID: 8300000, guid: 0e94d80e2a05ac0439123d7cf5130222, type: 3}
@@ -17587,6 +17589,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 1
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: DeadDuckLanding
     clip: {fileID: 8300000, guid: d8da9b949cd4ae745875078d17a85732, type: 3}
@@ -17595,6 +17598,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: ScoreTick
     clip: {fileID: 8300000, guid: a800f5b8d3fa8304a933700cd354a95e, type: 3}
@@ -17603,6 +17607,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: UIClick
     clip: {fileID: 8300000, guid: b52f2199c07283045ad691116ea15857, type: 3}
@@ -17611,6 +17616,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 1
     source: {fileID: 0}
   - name: Quack
     clip: {fileID: 8300000, guid: c30642908b4ccd84586a956a0fe9627e, type: 3}
@@ -17619,6 +17625,7 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
   - name: PauseBeep
     clip: {fileID: 8300000, guid: bcde7eec12779474a8c7164c8f1a7665, type: 3}
@@ -17627,14 +17634,16 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 1
     source: {fileID: 0}
   - name: DuckFall
     clip: {fileID: 8300000, guid: 43e564405cd120d4ab8b67e143c9dcd4, type: 3}
-    volume: 0.54
+    volume: 0.19
     pitch: 1
     spatialBlend: 0
     loop: 0
     playOnAwake: 0
+    ignoreListenerPause: 0
     source: {fileID: 0}
 --- !u!4 &2001974179
 Transform:

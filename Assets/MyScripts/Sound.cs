@@ -15,6 +15,7 @@ public class Sound
     public float spatialBlend;
     public bool loop;
     public bool playOnAwake;
+    public bool ignoreListenerPause;
     [HideInInspector]
     public AudioSource source;
 }
