@@ -1,5 +1,4 @@
 
-using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -18,6 +17,7 @@ public class PauseMenuScript : MonoBehaviour
         print("high score: " + gameData.highScore);
         PlayerPrefs.SetInt("highScore", gameData.highScore);
         PlayerPrefs.Save();
+        AudioListener.pause = false;
         Time.timeScale = 1;
         SceneManager.LoadScene("FrontEnd");
     }
