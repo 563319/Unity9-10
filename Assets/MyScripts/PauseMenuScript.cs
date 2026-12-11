@@ -18,6 +18,20 @@ public class PauseMenuScript : MonoBehaviour
         PlayerPrefs.SetInt("highScore", gameData.highScore);
         PlayerPrefs.Save();
         AudioListener.pause = false;
+        //audio to stop
+        AudioManager.instance.StopSound("GameMUSIC");
+        //
+        AudioManager.instance.StopSound("GunShot");
+        AudioManager.instance.StopSound("DogBark");
+        AudioManager.instance.StopSound("WingsFlap");
+        AudioManager.instance.StopSound("DeadDuckLanding");
+        AudioManager.instance.StopSound("ScoreTick");
+        AudioManager.instance.StopSound("Quack");
+        AudioManager.instance.StopSound("DuckFall");
+        AudioManager.instance.StopSound("LostJINGLE");
+        AudioManager.instance.StopSound("WonJINGLE");
+
+        //
         Time.timeScale = 1;
         SceneManager.LoadScene("FrontEnd");
     }
